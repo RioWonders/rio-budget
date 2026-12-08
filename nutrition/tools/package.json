@@ -1,0 +1,17 @@
+{
+  "name": "nutrition-vendor-build",
+  "private": true,
+  "description": "Bundles third-party libraries into ../vendor so the app runs with no build step and no runtime CDN.",
+  "type": "module",
+  "scripts": {
+    "build": "node build-vendor.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.18.0",
+    "barcode-detector": "3.2.5",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
